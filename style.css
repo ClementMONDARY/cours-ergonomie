@@ -10,6 +10,7 @@ body {
     margin: 0;
     padding: 0;
     background-color: #fafbfc; /* Fond très clair */
+    color: #777;
 }
 
 /* =========================================
@@ -59,8 +60,8 @@ body {
 /* Faux CTA qui attire l'attention mais ne sert à rien */
 .btn-primary {
     display: inline-block;
-    background-color: #333; /* Bouton gris foncé uni, comme sur le formulaire de l'autre page */
-    color: white;
+    background-color: rgb(228, 228, 228); /* Bouton gris foncé uni, comme sur le formulaire de l'autre page */
+    color: rgb(196, 196, 196);
     padding: 12px 25px;
     font-size: 13px;
     border-radius: 4px;
@@ -69,26 +70,25 @@ body {
 
 /* Le Footer avec le vrai lien caché */
 .footer-trap {
+    display: flex;
+    justify-content: center;
     margin-top: auto;
     background-color: #fff;
     padding: 15px;
     text-align: right;
     border-top: 1px solid #eee;
     flex-shrink: 0;
+    color: gray;
 }
 
 .copyright {
-    color: #ccc;
     font-size: 12px;
     margin-right: 50px;
 }
 
 .hidden-link {
     /* Le lien ne ressemble pas à un lien : pas de soulignement, couleur grise, pas de cursor pointer */
-    text-decoration: none;
-    color: #b0bec5; 
     font-size: 12px;
-    cursor: default; /* GROS PIÈGE ERGONOMIQUE */
 }
 
 /* =========================================
@@ -170,6 +170,12 @@ body {
     gap: 15px;
 }
 
+@media (max-width: 768px) {
+    .news-grid {
+        flex-direction: column;
+    }
+}
+
 .news-card {
     background-color: #fcfcfc;
     border: 1px solid #f0f0f0;
@@ -179,7 +185,7 @@ body {
 
 .news-date {
     font-size: 10px;
-    color: #ccc;
+    color: grey;
     display: block;
     margin-bottom: 5px;
 }
@@ -202,12 +208,12 @@ body {
     color: #ccc;
     text-decoration: underline;
     margin-top: 10px;
-    cursor: default;
+    cursor: pointer;
 }
 
 .useless-banner {
     background-color: #f7f9fa;
-    color: #b0bec5;
+    color: grey;
     text-align: center;
     padding: 40px;
     font-style: italic;
